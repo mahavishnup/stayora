@@ -1,0 +1,12 @@
+components/ui/*
+.vscode/*
+.claude/*
+.expo/*
+node_modules/*
+assets/*
+android/*
+ios/*
+package-lock.json
+app.json
+tsconfig.json
+package.json
